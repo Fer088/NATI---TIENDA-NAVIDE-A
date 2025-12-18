@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NATI – Tienda Navideña</title>
+
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <style>
+
+    body {
+      background: linear-gradient(180deg, #0b3d2e, #145a32);
+      color: #fff;
+      font-family: 'Poppins', sans-serif;
+    }
+
+
+    .btn-ofertas {
+    background: linear-gradient(45deg, #d4af37, #f8e9a1);
+    color: #145a32 !important;
+    font-weight: bold;
+    border: none;
+    box-shadow: 0 4px 15px rgba(212, 175, 55, 0.4);
+    }
+    .navbar {
+      background-color: #b11226;
+    }
+    .navbar-brand, .nav-link {
+      color: #f8e9a1 !important;
+      font-weight: 600;
+    }
+    section {
+    padding: 60px 0;
+    }
+
+    .navbar {
+    background: linear-gradient(90deg, #b11226, #d62828);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+    border-bottom: 3px solid #d4af37;
+    }
+
+    .nav-link {
+    color: #f8e9a1 !important;
+    font-weight: 600;
+    }
+
+    .nav-link:hover {
+    color: #ffffff !important;
+    text-shadow: 0 0 6px #d4af37;}
+
+    .btn-ofertas {
+    background-color: #d4af37;
+    color: #000;
+    border-radius: 20px;
+    padding: 6px 18px;
+    transition: transform 0.3s ease;
+    }
+
+    .btn-ofertas:hover {
+    transform: scale(1.1);
+    }
+    .carousel-item img {
+      height: 600px;
+      object-fit: cover;
+    }
+    
+   .card {
+    background: rgba(255, 255, 255, 0.95);
+    border: none;
+    border-radius: 20px;
+    overflow: hidden;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    height: 100%;
+    }
+
+    .card:hover {
+    transform: translateY(-15px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.5);
+    border: 1px solid #d4af37;
+    }
+
+    .card img {
+    height: 220px;
+    object-fit: cover;
+    transition: transform 0.5s;
+    }
+
+    .card:hover img {
+    transform: scale(1.05);
+    }
+
+    .card-body {
+    padding: 1.5rem;
+    text-align: center;
+    }
+
+    .card-title {
+    font-weight: 600;
+    color: #0b3d2e;
+    }
+
+    .card-text {
+    color: #555;
+    font-size: 0.9rem;
+    }
+
+    .nav-tabs .nav-link {
+      color: #f8e9a1;
+    }
+    .nav-tabs .nav-link.active {
+      background-color: #d4af37;
+      color: #000;
+      font-weight: bold;
+    }
+    footer {
+      background-color: #021f14;
+      padding: 25px 0;
+    }
+    footer a {
+      color: #f8e9a1;
+      margin: 0 10px;
+      font-size: 1.5rem;
+    }
+
+    #inicio {
+    padding: 25;
+    }
+
+    #panetones img {
+    max-height: 260px;
+    width: auto;
+    border-radius: 15px;
+    object-fit: contain;
+    }
+
+    #contacto {
+    padding: 45px 0;
+    }
+
+    .tab-content {
+    max-width: 420px;
+    margin: 0 auto;
+    background-color: #1f2428;
+    border-radius: 18px;
+    }
+
+    .tab-content {
+    max-width: 420px;
+    margin: 0 auto;
+    background-color: #1f2428;
+    border-radius: 18px;
+    }
+
+    .paneton-card img {
+    width: 100%;
+    max-width: 260px;
+    border-radius: 16px;
+    margin-bottom: 15px;
+    }
+</style>
+</head>
+<body>
+    <link href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<nav class="navbar navbar-expand-lg fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="#inicio">🎄 NATI – TIENDA NAVIDEÑA </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="#productos">Productos</a></li>
+        <li class="nav-item"><a class="nav-link" href="#panetones">Panetones</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+        <li class="nav-item"><a class="btn btn-ofertas ms-lg-3" href="#">Ofertas</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section id="inicio">
+  <div id="carouselNati" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-indicators">
+      <button data-bs-target="#carouselNati" data-bs-slide-to="0" class="active"></button>
+      <button data-bs-target="#carouselNati" data-bs-slide-to="1"></button>
+      <button data-bs-target="#carouselNati" data-bs-slide-to="2"></button>
+    </div>
+    <div class="carousel-inner">
+
+      <div class="carousel-item active">
+        <img src="https://images.unsplash.com/photo-1608132055071-aea9bf8e121e?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D=80" class="d-block w-100" alt="Navidad">
+        <div class="carousel-caption">
+          <h2>Navidad mágica</h2>
+          <p>Decoraciones únicas para tu hogar</p>
+          <a class="btn btn-ofertas">Ver Ofertas</a>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="https://images.unsplash.com/photo-1641621124267-fd9c1745e8b5?q=80&w=1133&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D=80" class="d-block w-100" alt="Panetón">
+        <div class="carousel-caption">
+          <h2>Panetones Premium</h2>
+          <p>Las mejores marcas para compartir</p>
+          <a class="btn btn-ofertas">Comprar Ahora</a>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="https://images.unsplash.com/photo-1607469256872-48074e807b0a?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D=80" class="d-block w-100" alt="Regalos">
+        <div class="carousel-caption">
+          <h2>Regalos especiales</h2>
+          <p>Haz inolvidable esta Navidad</p>
+          <a class="btn btn-ofertas">Ver Ofertas</a>
+        </div>
+      </div>
+    </div>
+    <button class="carousel-control-prev" data-bs-target="#carouselNati" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" data-bs-target="#carouselNati" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+</section>
+
+<section id="productos">
+  <div class="container">
+    <h2 class="text-center mb-5">🎁 Productos Navideños</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card">
+          <img src="https://cdn-blog.joinnus.com/blog/wp-content/uploads/2021/12/21172311/miski-tanta.jpg" class="card-img-top" alt="Panetón">
+          <div class="card-body">
+            <h5 class="card-title">Panetón Artesanal</h5>
+            <p class="card-text">Delicioso y esponjoso</p>
+            <p><strong>S/ 35.00</strong></p>
+            <button class="btn btn-success">Agregar al carrito</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card">
+          <img src="https://cdn.milenio.com/uploads/media/2019/12/18/conoce-la-historia-de-las_0_22_958_596.jpg" class="card-img-top" alt="Luces">
+          <div class="card-body">
+            <h5 class="card-title">Luces LED</h5>
+            <p class="card-text">Iluminación cálida navideña</p>
+            <p><strong>S/ 25.00</strong></p>
+            <button class="btn btn-success">Agregar al carrito</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card">
+          <img src="https://i5.walmartimages.com/asr/20a8d66c-41fa-484e-a7c6-6841ceb98921.2cafbe9fe8848105c1dc8ac0498208cd.webp?odnHeight=612&odnWidth=612&odnBg=FFFFFF" class="card-img-top" alt="Adornos">
+          <div class="card-body">
+            <h5 class="card-title">Adornos Navideños</h5>
+            <p class="card-text">Para todos los gustos</p>
+            <p><strong>S/ 18.00</strong></p>
+            <button class="btn btn-success">Agregar al carrito</button>
+          </div>
+        </div>
+      </div>
+            <div class="col-md-4">
+        <div class="card">
+          <img src="https://cdn7.kiwilimon.com/ss_secreto/1087/640x640/1087.jpg.webp" class="card-img-top" alt="Luces">
+          <div class="card-body">
+            <h5 class="card-title">Guirnaldas</h5>
+            <p class="card-text">Productos de calidad</p>
+            <p><strong>S/ 15.00</strong></p>
+            <button class="btn btn-success">Agregar al carrito</button>
+          </div>
+        </div>
+      </div>
+            <div class="col-md-4">
+        <div class="card">
+          <img src="https://media.glamour.mx/photos/6190631b2d97bd4c522a50a4/master/w_1600%2Cc_limit/243357.jpg" class="card-img-top" alt="Luces">
+          <div class="card-body">
+            <h5 class="card-title">Estrellas y esferas</h5>
+            <p class="card-text">Diseños unicos y originales</p>
+            <p><strong>S/ 20.00</strong></p>
+            <button class="btn btn-success">Agregar al carrito</button>
+          </div>
+        </div>
+      </div>
+            <div class="col-md-4">
+        <div class="card">
+          <img src="https://www.actitudfem.com/media/files/images/2024/12/nacimientos-navidenos-tendencias-20241.jpg" class="card-img-top" alt="Luces">
+          <div class="card-body">
+            <h5 class="card-title">Nacimientos Decorativos</h5>
+            <p class="card-text">Sencillos y completos</p>
+            <p><strong>S/ 40.00</strong></p>
+            <button class="btn btn-success">Agregar al carrito</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="panetones">
+  <div class="container">
+    <h2 class="text-center mb-4">🍞 Panetones</h2>
+
+    <ul class="nav nav-tabs justify-content-center mb-3">
+      <li class="nav-item">
+        <a class="nav-link active" data-bs-toggle="tab" href="#gloria">Gloria</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" data-bs-toggle="tab" href="#donofrio">Donofrio</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" data-bs-toggle="tab" href="#motta">Motta</a>
+      </li>
+    </ul>
+
+    <div class="tab-content p-4 bg-dark rounded-bottom text-center">
+
+
+      <div class="tab-pane fade show active" id="gloria">
+        <div class="paneton-card">
+          <img src="https://wongfood.vtexassets.com/arquivos/ids/798586/355510-01-25015.jpg?v=638981337898800000" alt="Panetón Gloria">
+          <p class="paneton-text">Panetón clásico Gloria, ideal para la familia.</p>
+          <p class="paneton-price">S/ 28.00</p>
+          <button class="btn btn-ofertas">Comprar Ahora</button>
+        </div>
+      </div>
+
+    
+      <div class="tab-pane fade" id="donofrio">
+        <div class="paneton-card">
+          <img src="https://wongfood.vtexassets.com/arquivos/ids/801511-800-auto?v=638997969720830000&width=800&height=auto&aspect=true" alt="Panetón Donofrio">
+          <p class="paneton-text">Panetón Donofrio con frutas seleccionadas.</p>
+          <p class="paneton-price">S/ 32.00</p>
+          <button class="btn btn-ofertas">Comprar Ahora</button>
+        </div>
+      </div>
+
+      <div class="tab-pane fade" id="motta">
+        <div class="paneton-card">
+          <img src="https://piccolosgastronomia.com/cdn/shop/products/IT-700_Motta_Traditional_Italian_Panettone_35.2_oz._1kg_800x_751fe58c-823a-4fd7-b948-61134926efea.jpg?v=1670688663&width=800" alt="Panetón Motta">
+          <p class="paneton-text">Panetón Motta de tradición italiana.</p>
+          <p class="paneton-price">S/ 45.00</p>
+          <button class="btn btn-ofertas">Comprar Ahora</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="contacto">
+  <div class="container">
+    <h2 class="text-center mb-3">📩 Contáctanos</h2>
+    <form class="row g-3">
+      <div class="col-md-6">
+        <label class="form-label"><i class="bi bi-person-fill"></i> Nombre</label>
+        <input type="text" class="form-control">
+      </div>
+      <div class="col-md-6">
+        <label class="form-label"><i class="bi bi-envelope-fill"></i> Correo</label>
+        <input type="email" class="form-control">
+      </div>
+      <div class="col-12">
+        <label class="form-label"><i class="bi bi-arrow-down-circle-fill"></i> Motivo</label>
+        <select class="form-select">
+          <option>Consulta</option>
+          <option>Pedido</option>
+          <option>Reclamo</option>
+        </select>
+      </div>
+      <div class="col-12">
+        <label class="form-label"><i class="bi bi-chat-dots-fill"></i> Mensaje</label>
+        <textarea class="form-control" rows="4"></textarea>
+      </div>
+      <div class="col-12 text-center">
+        <button class="btn btn-ofertas"><i class="bi bi-send-fill"></i> Enviar</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<footer class="text-center">
+  <p>© 2025 NATI – Tienda Navideña. Todos los derechos reservados.</p>
+  <div>
+    <a href="#"><i class="bi bi-github"></i></a>
+    <a href="#"><i class="bi bi-youtube"></i></a>
+    <a href="#"><i class="bi bi-facebook"></i></a>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
